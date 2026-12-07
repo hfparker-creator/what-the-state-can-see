@@ -127,8 +127,8 @@ children.push(
   ...figure("fig_source_tier_map.png", 1440 / 1620, "Default map view: all placed reports, colored by source-confirmation tier."),
   ...figure("fig_chapter_view.png", 1440 / 1800, "Chapter 1 view: narrative panel plus the map filtered to that era's reports."),
   ...figure("fig_cpuc_choropleth.png", 1440 / 1620, "CPUC trip-volume choropleth by census tract."),
-  p("Live product: [add your deployed Streamlit Cloud link here]"),
-  p("Code and data: [add your GitHub link here]"),
+  p("Live product: https://what-the-state-can-see-anyhc5vgjtsxim5hsqktsb.streamlit.app/"),
+  p("Code and data: https://github.com/hfparker-creator/what-the-state-can-see"),
   p(
     "The viewer should navigate the map as they see fit, first going through each chapter and noticing how " +
     "the different eras of vehicle rollout and policy introduction change what gets reported and what " +
@@ -174,6 +174,14 @@ children.push(
   p(
     "I'd be glad to have this shared with the class if it's useful to others working on data transparency or " +
     "urban AV oversight topics."
+  ),
+  h1("AI Use Disclosure"),
+  p(
+    "I used Claude (Anthropic) throughout this project as a coding and data-wrangling assistant: parsing the " +
+    "DMV PDF forms, building the geocoding and cross-dataset matching pipeline, generating the figures, and " +
+    "assembling the Streamlit app, slide deck, and this report's technical sections. The research question, " +
+    "the project's framing and design decisions, the Motivations and Interpretation sections, and the final " +
+    "editorial judgment throughout are my own."
   ),
 );
 

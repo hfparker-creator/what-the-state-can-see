@@ -30,3 +30,5 @@ AVprojectdata/cpuc_extracted/
 slide-*.jpg
 page-*.jpg
 fpage-*.jpg
+CLAUDE.md
+.claude/

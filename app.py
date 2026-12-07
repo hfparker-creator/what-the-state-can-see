@@ -5,10 +5,10 @@ import folium
 import leafmap.foliumap as leafmap
 from shapely import wkt
 
-st.set_page_config(page_title="What the State Can See", layout="wide")
+st.set_page_config(page_title="Autonomous vehicle crash reporting: who says what?", layout="wide")
 
-st.title("What the State Can See")
-st.caption("When a robotaxi crashes in San Francisco, what actually becomes public data, who writes it, and what never gets recorded at all?")
+st.title("Autonomous vehicle crash reporting: who says what?")
+st.caption("Mapping the Gaps in SF Robotaxi Oversight — when a robotaxi crashes in San Francisco, what actually becomes public data, who writes it, and what never gets recorded at all?")
 
 points = pd.read_csv("data/dmv_sf_points_final.csv")
 points["accident_date"] = pd.to_datetime(points["accident_date"])
