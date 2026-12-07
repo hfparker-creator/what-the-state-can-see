@@ -1,0 +1,32 @@
+# python / jupyter
+urp535_venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# node
+node_modules/
+
+# os
+.DS_Store
+
+# unrelated coursework living in the same folder, not part of this project
+Lab2/
+Lab4/
+Lab5/
+Lab6/
+Lab7/
+Lab9/
+535 highrise project/
+cache/
+
+# raw bulky source data, not needed to run the app or reproduce the core analysis
+AVprojectdata/dmv_pdfs/
+AVprojectdata/cpuc_quarterly/
+AVprojectdata/cpuc_extracted/
+
+# scratch render artifacts from building the deck/report (not the final deliverables)
+*.pdf.bak
+slide-*.jpg
+page-*.jpg
+fpage-*.jpg

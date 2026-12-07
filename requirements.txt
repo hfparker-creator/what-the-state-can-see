@@ -1,0 +1,7 @@
+folium==0.20.0
+geopandas==1.2.0
+leafmap==0.64.8
+numpy==2.5.4
+pandas==2.3.3
+shapely==2.2.0
+streamlit==1.68.0
